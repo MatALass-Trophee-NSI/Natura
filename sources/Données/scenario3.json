@@ -1,0 +1,114 @@
+{
+  "musique": "ice_song.mp3",
+  "start_node": "frame_1",
+  "nodes": {
+    "frame_1": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Neige01.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "La glace met des siècles à naître. Elle garde en mémoire chaque hiver, chaque tempête, chaque silence. Et au milieu de cette archive fragile, une vie commence. Un bébé ours polaire avance maladroitement sur la banquise fissurée.",
+      "suivant": "frame_2"
+    },
+
+    "frame_2": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Neige02.png",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "Il ne connaît pas la peur. Pas encore. Il croit que la glace est éternelle.",
+      "suites_choix": {
+        "A": {"texte": "Suivre l’ourson", "suivant": "frame_3"},
+        "B": {"texte": "Explorer les structures humaines", "suivant": "frame_4"}
+      }
+    },
+
+    "frame_3": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Neige03.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "L’ourson glisse, se relève, avance vers l’horizon. Sous ses pattes, la glace craque légèrement. Il ignore que ce monde fond plus vite que ses pas ne peuvent le porter.",
+      "suivant": "frame_5"
+    },
+
+    "frame_4": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Neige04.png",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Natura",
+      "texte": "Sous la banquise, l’humain a construit ses cathédrales de chaleur. Des centres de calcul énergivores tournent sans repos. La vapeur s’élève. La glace fond autour des installations. Chaque donnée stockée réchauffe un peu plus le monde.",
+      "suivant": "frame_6"
+    },
+
+    "frame_5": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Neige03.png",
+      "image_perso": "Images/Personnages/colere.png",
+      "nom_perso": "Natura",
+      "texte": "L’innocence joue encore dans la neige. Mais un grondement sourd traverse la banquise. Mille ans de glace se fissurent en silence.",
+      "suivant": "frame_7"
+    },
+
+    "frame_6": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Neige05.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Les écrans affichent : Stabilité 98%. Impact biologique : négligeable. La logique du rendement ne tremble jamais.",
+      "suites_choix": {
+        "A": {"texte": "Saboter les systèmes thermiques", "suivant": "frame_5"},
+        "B": {"texte": "Optimiser les centres de calcul", "suivant": "frame_8"}
+      }
+    },
+
+    "frame_7": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Neige07.png",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Natura",
+      "texte": "La banquise se brise. L’ourson est isolé sur un fragment dérivant. L’eau noire s’ouvre sous lui.",
+      "suites_choix": {
+        "A": {"texte": "Sauver l’ourson immédiatement", "suivant": "fin_A"},
+        "B": {"texte": "Stabiliser les infrastructures", "suivant": "fin_B"},
+        "C": {"texte": "Optimiser les centres de calcul", "suivant": "fin_C"}
+      }
+    },
+
+    "frame_8": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Neige08.png",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Système",
+      "texte": "Température : +3.2°C. Rendement : 99.7%. Flux de données : optimal. À travers une vitre, l’ourson lutte dans l’eau glacée. Un message apparaît brièvement : Présence biologique détectée. Il est automatiquement effacé.",
+      "suivant": "fin_C"
+    },
+
+    "fin_A": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Neige09.png",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "Tu as sauvé un battement de cœur. Mais derrière toi, la glace continue de fondre.",
+      "impact_final": {"nature": 40, "humanite": 20, "technologie": -20}
+    },
+
+    "fin_B": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Neige10.png",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Natura",
+      "texte": "La zone est stabilisée. L’ourson glisse dans l’eau noire et disparaît.",
+      "impact_final": {"nature": 10, "humanite": -25, "technologie": 15}
+    },
+
+    "fin_C": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Neige09.png",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Système",
+      "texte": "Les serveurs ronronnent. Les données circulent. L’ourson cesse de lutter. RAPPORT : Stabilité garantie. Pertes biologiques : négligeables.",
+      "impact_final": {"nature": -30, "humanite": -30, "technologie": 50}
+    }
+  }
+}

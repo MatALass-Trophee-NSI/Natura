@@ -1,0 +1,17 @@
+{
+    "resolution": [
+        2560,
+        1440
+    ],
+    "plein_ecran": false,
+    "volume": 0.19230769230769232,
+    "config_des_touches": {
+        "Skip_Dialogue": 32,
+        "Pause_Dialogue": 104,
+        "Auto_Dialogue": 119,
+        "Auto_Dialogue_Speed_-": 1073741911,
+        "Auto_Dialogue_Speed_+": 1073741910,
+        "Historique": 113,
+        "Echap": 27
+    }
+}

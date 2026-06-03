@@ -1,0 +1,78 @@
+{
+  "musique": "space.mp3",
+  "start_node": "frame_1",
+  "nodes": {
+
+    "frame_1": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Espace01.png",
+      "image_perso": "Images/Personnages/colere.png",
+      "nom_perso": "Natura",
+      "texte": "Natura s’élève dans l’espace. Autour d’elle, des formes rapides traversent le vide. Des masses sombres, proches, menaçantes. Des météorites… pense-t-elle. Même ici, le danger semble exister.",
+      "suivant": "frame_2"
+    },
+
+    "frame_2": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Espace02.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Mais en observant la Terre de plus près, Natura comprend. Ces objets ne sont pas naturels. Ce sont des satellites humains, clignotants, organisés, abandonnés pour certains. Le ciel n’est plus libre.",
+      "suites_choix": {
+        "A": {"texte": "Détruire tous les satellites", "suivant": "fin_A"},
+        "B": {"texte": "Rééquilibrer les satellites", "suivant": "fin_B"},
+        "C": {"texte": "Garder quelques satellites", "suivant": "fin_C"},
+        "D": {"texte": "Développer davantage le système", "suivant": "fin_D"},
+        "E": {"texte": "Ne rien faire", "suivant": "fin_E"}
+      }
+    },
+
+
+
+    "fin_A": {
+      "type": "fin",
+      "image_fond": "Images/Decors/noir.jpg",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "Les satellites disparaissent. Le ciel redevient vide. Mais sur Terre, les systèmes s’effondrent. L’humanité vacille dans le silence.",
+      "impact_final": {"nature": 60, "humanite": -30, "technologie": -60}
+    },
+
+    "fin_B": {
+      "type": "fin",
+      "image_fond": "Images/Decors/noir.jpg",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "Le nombre de satellites diminue. L’orbite respire à nouveau. La Terre retrouve un équilibre fragile.",
+      "impact_final": {"nature": 30, "humanite": 30, "technologie": 30}
+    },
+
+    "fin_C": {
+      "type": "fin",
+      "image_fond": "Images/Decors/noir.jpg",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Une partie des satellites disparaît. Le reste demeure. Un équilibre imparfait mais stable persiste.",
+      "impact_final": {"nature": -60, "humanite": 30, "technologie": 60}
+    },
+
+    "fin_D": {
+      "type": "fin",
+      "image_fond": "Images/Decors/noir.jpg",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Les satellites se multiplient. La Terre est entourée d’une sphère lumineuse parfaite. Tout est contrôlé.",
+      "impact_final": {"nature": -60, "humanite": 45, "technologie": 60}
+    },
+
+    "fin_E": {
+      "type": "fin",
+      "image_fond": "Images/Decors/noir.jpg",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Natura",
+      "texte": "Les satellites continuent de s’accumuler. Les collisions commencent. L’orbite devient instable, saturée.",
+      "impact_final": {"nature": 0, "humanite": 0, "technologie": 0}
+    }
+
+  }
+}

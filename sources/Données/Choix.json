@@ -1,0 +1,136 @@
+{
+  "Choix_0001": {
+    "titre": "Titre...",
+    "description": "Description...",
+    "choix": {
+      "A": {
+        "text": "Texte_Choix_A",
+        "impact_direct": {"nature": -5, "humain": 10, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "B": {
+        "text": "Texte_Choix_B",
+        "impact_direct": {"nature": 0, "humain": -5, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "C": {
+        "text": "Texte_Choix_C",
+        "impact_direct": {"nature": -2, "humain": 5, "technologie": 0},
+        "activer_par_defaut": false
+      },
+      "D": {
+        "text": "Texte_Choix_D",
+        "impact_direct": {"nature": 3, "humain": -10, "technologie": 0},
+        "activer_par_defaut": false
+      }
+    }
+  },
+
+  "Choix_0002": {
+    "titre": "Titre...",
+    "description": "Description...",
+    "choix": {
+      "A": {
+        "text": "Texte_Choix_A",
+        "impact_direct": {"nature": -5, "humain": 10, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "B": {
+        "text": "Texte_Choix_B",
+        "impact_direct": {"nature": 0, "humain": -5, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "C": {
+        "text": "Texte_Choix_C",
+        "impact_direct": {"nature": -2, "humain": 5, "technologie": 0},
+        "activer_par_defaut": false
+      },
+      "D": {
+        "text": "Texte_Choix_D",
+        "impact_direct": {"nature": 3, "humain": -10, "technologie": 0},
+        "activer_par_defaut": false
+      }
+    }
+  },
+
+  "Choix_0003": {
+    "titre": "Titre...",
+    "description": "Description...",
+    "choix": {
+      "A": {
+        "text": "Texte_Choix_A",
+        "impact_direct": {"nature": -5, "humain": 10, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "B": {
+        "text": "Texte_Choix_B",
+        "impact_direct": {"nature": 0, "humain": -5, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "C": {
+        "text": "Texte_Choix_C",
+        "impact_direct": {"nature": -2, "humain": 5, "technologie": 0},
+        "activer_par_defaut": false
+      },
+      "D": {
+        "text": "Texte_Choix_D",
+        "impact_direct": {"nature": 3, "humain": -10, "technologie": 0},
+        "activer_par_defaut": false
+      }
+    }
+  },
+
+  "Choix_0004": {
+    "titre": "Titre...",
+    "description": "Description...",
+    "choix": {
+      "A": {
+        "text": "Texte_Choix_A",
+        "impact_direct": {"nature": -5, "humain": 10, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "B": {
+        "text": "Texte_Choix_B",
+        "impact_direct": {"nature": 0, "humain": -5, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "C": {
+        "text": "Texte_Choix_C",
+        "impact_direct": {"nature": -2, "humain": 5, "technologie": 0},
+        "activer_par_defaut": false
+      },
+      "D": {
+        "text": "Texte_Choix_D",
+        "impact_direct": {"nature": 3, "humain": -10, "technologie": 0},
+        "activer_par_defaut": false
+      }
+    }
+  },
+
+  "Choix_0005": {
+    "titre": "Titre...",
+    "description": "Description...",
+    "choix": {
+      "A": {
+        "text": "Texte_Choix_A",
+        "impact_direct": {"nature": -5, "humain": 10, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "B": {
+        "text": "Texte_Choix_B",
+        "impact_direct": {"nature": 0, "humain": -5, "technologie": 0},
+        "activer_par_defaut": true
+      },
+      "C": {
+        "text": "Texte_Choix_C",
+        "impact_direct": {"nature": -2, "humain": 5, "technologie": 0},
+        "activer_par_defaut": false
+      },
+      "D": {
+        "text": "Texte_Choix_D",
+        "impact_direct": {"nature": 3, "humain": -10, "technologie": 0},
+        "activer_par_defaut": false
+      }
+    }
+  }
+}

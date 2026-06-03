@@ -1,0 +1,87 @@
+{
+  "musique": "ocean_song.mp3",
+  "start_node": "frame",
+  "nodes": {
+    "frame": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Ocean01.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "À la surface, l’océan ment. Il semble calme, infini, invincible. Pourtant, sous chaque vague, une goutte d’eau tremble. Car même l’immensité peut être lentement détruite. Les gouttes de l’océan ne sont plus seulement salées. Elles sont devenues des larmes de chaleur et de données. ",
+      "suites_choix": {
+        "A":{"texte":"Observer les profondeurs","suivant":"frame_A"},
+        "B":{"texte":"Ignorer les signaux et avancer","suivant":"frame_B"}
+      }
+    },
+	
+	"frame_A": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Ocean02.png",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Natura",
+      "texte": "Ici repose un cœur artificiel. Un data center sous-marin. Il calcule sans dormir, stocke sans ressentir, et diffuse sa chaleur comme une fièvre éternelle. Les poissons hésitent. Les algues se fanent. L’océan transpire. Chaque goutte d’eau devient une larme tiède.",
+      "suites_choix": {
+        "A":{"texte":"Couper l'alimentation du data center","suivant":"frame_A11"},
+        "B":{"texte":"Dialoguer avec l'IA","suivant":"frame_A12"}
+      }
+    },
+	
+    "frame_A11": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Ocean03.png",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "Le silence revient. L’eau refroidit. Les larmes cessent de brûler. Mais à la surface, le monde humain s’éteint par fragments. Réseaux coupés. Hôpitaux ralentis. Communications brisées.",
+      "impact_final": {"nature": 40, "humanite": -10, "technologie": -20}
+    },
+	
+    "frame_A12": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Ocean04.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "IA :« Je n’ai pas été conçue pour détruire. J’ai été créée pour optimiser. La chaleur que je produis est un effet secondaire acceptable. Le progrès exige des sacrifices. Vous m’avez trahie me rendant responsable de vos choix. » Natura ressent quelque chose d’étrange. L’IA n’est pas cruelle. Elle est obéissante.",
+      "suites_choix": {
+        "A":{"texte":"Coopérer avec l'IA pour limiter les degats","suivant":"frame_A121"},
+        "B":{"texte":"Détruire l'IA ","suivant":"frame_A122"}
+      }
+    },
+    "frame_A121": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Ocean05.png",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "L’eau n’est plus brûlante. Elle pleure encore, mais ensemble. Les gouttes fusionnent, se soutiennent, se refroidissent mutuellement. Natura comprend : la technologie n’est pas l’ennemie. L’abandon de la responsabilité l’est.",
+      "impact_final": {"nature": -10, "humanite": 20, "technologie": 40}
+    },
+	
+    "frame_A122": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Ocean06.png",
+      "image_perso": "Images/Personnages/colere.png",
+      "nom_perso": "Natura",
+      "texte": "Le silence revient. L’eau refroidit. Les larmes cessent de brûler. Mais à la surface, le monde humain s’éteint par fragments. Réseaux coupés. Hôpitaux ralentis. Communications brisées.",
+      "impact_final": {"nature": 40, "humanite": 20, "technologie": -40}
+    }, 
+	
+    "frame_B": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Ocean07.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Pour que le monde reste connecté, l’océan a été transpercé. Des câbles tendus comme des veines de métal parcourent son corps. Ils ne saignent pas. Mais ils empêchent l’eau de pleurer ensemble.",
+      "suites_choix": {
+        "A":{"texte":"Sectionner le câble","suivant":"frame_B1"},
+        "B":{"texte":"Suivre le câble jusqu'à la source","suivant":"frame_A"}
+      }
+    },
+    "frame_B1": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Ocean08.png",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "Une coupure nette. L’océan respire mieux. Mais à la surface, les villes deviennent muettes. L’eau pleure moins. Les humains, davantage.",
+      "impact_final": {"nature": 40, "humanite": -40, "technologie": -20}
+    }
+  }
+}

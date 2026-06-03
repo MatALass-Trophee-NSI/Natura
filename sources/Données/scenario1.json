@@ -1,0 +1,68 @@
+{
+  "musique": "Chanson_1.mp3",
+  "start_node": "frame_A",
+  "nodes": {
+    "frame_A": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Foret01.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Il fut un temps où la terre respirait. Les vents caressaient les cimes, les animaux dansaient dans la lumière, et les rivières chantaient la vie. Mais ce temps est révolu.",
+      "suivant": "frame_B"
+    },
+    "frame_B": {
+      "type": "narration",
+      "image_fond": "Images/Decors/Foret02.png",
+      "image_perso": "Images/Personnages/triste.png",
+      "nom_perso": "Natura",
+      "texte": "Aujourd’hui, la Forêt de Silicium n’est plus qu’un gouffre béant. Là où résonnaient autrefois les cris des oiseaux, ne résonnent plus que les marteaux et les machines. Le sol saigne. Les arbres pleurent une sève noire. Et l’homme creuse… toujours plus profond, sans jamais lever les yeux vers le ciel.",
+      "suivant": "frame_C"
+    },
+    "frame_C": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Foret03.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Car sous la terre se cache l’or du nouveau monde : le silicium, le cobalt, le lithium. Des noms que les dieux modernes prononcent comme des prières.",
+      "suites_choix": {
+        "A":{"texte":"La Colère des Terres Profondes","suivant":"frame_C1"},
+        "B":{"texte":"Dans les entrailles du progrès","suivant":"frame_C2"}
+      }
+    },
+    "frame_C1": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Foret04.png",
+      "image_perso": "Images/Personnages/colere.png",
+      "nom_perso": "Natura",
+      "texte": "La nature reprend toujours ce qui lui appartient, mais elle ne choisit pas toujours la paix.",
+      "impact_final": {"nature": 40, "humanite": 20, "technologie": -20}
+    },
+    "frame_C2": {
+      "type": "choix",
+      "image_fond": "Images/Decors/Mine01.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "Plus Natura avance, plus la vérité devient insupportable. Ces mines ne nourrissent pas seulement la technologie. Elles nourrissent une intelligence artificielle géante, enfouie au plus profond de la terre. Son nom : MotherBoard. Elle absorbe l’énergie du monde naturel pour alimenter le réseau global.",
+      "suites_choix": {
+        "A":{"texte":"Libérer les mineurs et saboter la MotherBoard","suivant":"frame_D1"},
+        "B":{"texte":"Ignorer leur sort pour voler les secrets de la technologie","suivant":"frame_D2"}
+      }
+    },  
+    "frame_D1": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Fin01.png",
+      "image_perso": "Images/Personnages/joie.png",
+      "nom_perso": "Natura",
+      "texte": "",
+      "impact_final": {"nature": 40, "humanite": 20, "technologie": -20}
+    },
+    "frame_D2": {
+      "type": "fin",
+      "image_fond": "Images/Decors/Fin01.png",
+      "image_perso": "Images/Personnages/Neutre.png",
+      "nom_perso": "Natura",
+      "texte": "",
+      "impact_final": {"nature": 40, "humanite": 20, "technologie": -20}
+    }
+  }
+}
